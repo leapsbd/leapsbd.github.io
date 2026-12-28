@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LEAPS BD — Low-RAM, Verified &amp; Open-Source Software Hub</title>
+  <meta name="description" content="Curated open-source, low-RAM, security-verified Windows and cross-platform tools tested in Bangladesh — official links only, zero re-hosted binaries." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("leapsbd.theme");
+        var l = localStorage.getItem("leapsbd.lang");
+        if (t === "light" || t === "dark") document.documentElement.dataset.theme = t;
+        if (l === "bn" || l === "en") {
+          document.documentElement.dataset.lang = l;
+          document.documentElement.lang = l;
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="./styles/tokens.css" />
+  <link rel="stylesheet" href="./styles/app.css" />
+</head>
+<body>
+  <a class="skip-link" href="#catalogGrid" data-i18n="skipToCatalog">Skip to verified tools</a>
+
+  <header class="topbar" role="banner">
+    <div class="container topbar-inner">
+      <a class="brand" href="./" aria-label="LEAPS BD Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2L4 5.5v6.2c0 5.1 3.4 9.6 8 10.8 4.6-1.2 8-5.7 8-10.8V5.5L12 2z" />
+            <path d="M9 12.2l2.1 2.1 4.2-4.4" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">LEAPS BD</span>
+          <span class="brand-tag" data-i18n="brandTag">Low-RAM • Explorer • Verified</span>
+        </span>
+      </a>
+
+      <nav class="topbar-controls" aria-label="View preferences">
+        <div class="segmented" role="group" aria-label="Language switch">
+          <button type="button" class="seg-btn" data-lang-btn="en" aria-pressed="true">EN</button>
+          <button type="button" class="seg-btn" data-lang-btn="bn" aria-pressed="false">বাংলা</button>
+        </div>
+
+        <button type="button" id="themeToggle" class="icon-btn" aria-label="Toggle light or dark theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+          </svg>
+          <span id="themeLabel" data-i18n="themeLight">Light</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <section class="intro-panel" aria-labelledby="heroHeading">
+      <div class="intro-main">
+        <h1 id="heroHeading" data-i18n="heroTitle">Explore Sleek, Low-RAM &amp; Verified Open-Source Tools</h1>
+        <p class="intro-copy" data-i18n="heroSubtitle">Every app here is personally tested on real Windows hardware, checked for RAM usage, verified via official GitHub releases, and scanned with Windows Defender. We never re-host installers—every download button goes straight to the creator's official source.</p>
+
+        <dl class="acronym-strip" aria-label="LEAPS Acronym Breakdown">
+          <div class="acronym-item"><dt>L</dt><dd data-i18n="acrL">Low-RAM &amp; Space</dd></div>
+          <div class="acronym-item"><dt>E</dt><dd data-i18n="acrE">Explorer Mind</dd></div>
+          <div class="acronym-item"><dt>A</dt><dd data-i18n="acrA">Appealing Apps</dd></div>
+          <div class="acronym-item"><dt>P</dt><dd data-i18n="acrP">Privacy-First</dd></div>
+          <div class="acronym-item"><dt>S</dt><dd data-i18n="acrS">Security-Verified</dd></div>
+        </dl>
+      </div>
+
+      <aside class="trust-box" aria-label="Safety pledge and quick verification">
+        <div class="trust-header">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3" y="11" width="18" height="11" rx="2" />
+            <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+          </svg>
+          <span data-i18n="trustTitle">Zero-Mirror Safety Standard</span>
+        </div>
+        <ul class="trust-list">
+          <li data-i18n="trustPoint1">Direct links strictly to official GitHub Releases &amp; homepages.</li>
+          <li data-i18n="trustPoint2">Tested for idle/active RAM footprint on mid-range laptops.</li>
+          <li data-i18n="trustPoint3">Verified open-source licenses, SHA-256 hashes &amp; Defender scans.</li>
+        </ul>
+        <button type="button" id="openVerifyBtn" class="btn-secondary full-width" data-i18n="openVerifyTool">How to Verify SHA-256 in Windows</button>
+      </aside>
+    </section>
+
+    <section class="workspace-toolbar" aria-label="Filter and search tools">
+      <div class="mode-tabs" role="tablist" aria-label="Catalog sections">
+        <button type="button" role="tab" id="tabVerified" class="mode-tab active" data-tab="verified" aria-selected="true">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M20 6L9 17l-5-5" />
+          </svg>
+          <span data-i18n="tabVerified">Verified Apps</span>
+          <span class="count-pill" id="countVerified">0</span>
+        </button>
+        <button type="button" role="tab" id="tabAvoid" class="mode-tab mode-tab-warn" data-tab="avoid" aria-selected="false">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z" />
+            <line x1="12" y1="9" x2="12" y2="13" />
+            <line x1="12" y1="17" x2="12.01" y2="17" />
+          </svg>
+          <span data-i18n="tabAvoid">Avoid / Watch Out</span>
+          <span class="count-pill" id="countAvoid">0</span>
+        </button>
+      </div>
+
+      <div class="controls-row">
+        <div class="search-wrap">
+          <svg class="search-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="11" cy="11" r="8" />
+            <line x1="21" y1="21" x2="16.65" y2="16.65" />
+          </svg>
+          <input id="searchInput" type="search" autocomplete="off" data-i18n-placeholder="searchPlaceholder" placeholder="Search apps, RAM, license, or replacement..." />
+        </div>
+
+        <label class="select-group">
+          <span class="sr-only" data-i18n="sortLabel">Sort by</span>
+          <select id="sortSelect" aria-label="Sort apps">
+            <option value="ram" data-i18n="sortRam">Lowest RAM First</option>
+            <option value="name" data-i18n="sortName">Name (A–Z)</option>
+            <option value="category" data-i18n="sortCategory">Category</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="category-pills" id="categoryPills" role="group" aria-label="Category filters"></div>
+    </section>
+
+    <div class="results-meta" aria-live="polite">
+      <span id="resultsCount"></span>
+      <button type="button" id="resetFiltersBtn" class="text-link hidden" data-i18n="resetFilters">Reset filters</button>
+    </div>
+
+    <section id="catalogGrid" class="catalog-grid" aria-label="Software directory"></section>
+
+    <div id="emptyState" class="empty-state hidden" role="status">
+      <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+        <circle cx="11" cy="11" r="8" />
+        <line x1="21" y1="21" x2="16.65" y2="16.65" />
+      </svg>
+      <h2 data-i18n="emptyTitle">No matching tools found</h2>
+      <p data-i18n="emptyDesc">Try clearing your search keyword or switching category filters.</p>
+      <button type="button" id="emptyResetBtn" class="btn-secondary" data-i18n="resetFilters">Reset filters</button>
+    </div>
+
+    <section id="verifySection" class="verify-panel" aria-labelledby="verifyHeading">
+      <div class="verify-panel-head">
+        <div>
+          <h2 id="verifyHeading" data-i18n="verifyTitle">Verify Any Download Yourself in 10 Seconds</h2>
+          <p data-i18n="verifyDesc">Never blindly trust any website—including ours. Download strictly from the official GitHub Release link, check the SHA-256 hash in PowerShell, and run Windows Defender before opening.</p>
+        </div>
+      </div>
+
+      <div class="verify-steps">
+        <div class="verify-card">
+          <div class="verify-label" data-i18n="verifyStep1Label">Step 1 • SHA-256 Check (PowerShell)</div>
+          <div class="code-row">
+            <code id="shaCmd">Get-FileHash ".\downloaded-file.exe" -Algorithm SHA256</code>
+            <button type="button" class="copy-btn" data-copy-target="shaCmd" data-i18n="copyBtn">Copy</button>
+          </div>
+          <p class="verify-hint" data-i18n="verifyStep1Hint">Compare the printed hash with the release's <code>.sha256</code> checksum on GitHub.</p>
+        </div>
+
+        <div class="verify-card">
+          <div class="verify-label" data-i18n="verifyStep2Label">Step 2 • Windows Defender CLI Scan</div>
+          <div class="code-row">
+            <code id="defCmd">&amp; "$env:ProgramFiles\Windows Defender\MpCmdRun.exe" -Scan -ScanType 3 -File ".\downloaded-file.exe"</code>
+            <button type="button" class="copy-btn" data-copy-target="defCmd" data-i18n="copyBtn">Copy</button>
+          </div>
+          <p class="verify-hint" data-i18n="verifyStep2Hint">Look for "found no threats" before extracting or executing portable tools.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>LEAPS BD</strong>
+        <p data-i18n="footerNote">Independent, privacy-first software benchmarks curated from Bangladesh. All trademarks &amp; binaries belong strictly to their original developers.</p>
+      </div>
+      <div class="footer-links" aria-label="Community channels">
+        <span class="footer-channel-label" data-i18n="communityLabel">Channels:</span>
+        <a href="#verifySection" class="footer-chip" data-i18n="footerVerifyLink">Safety Guide</a>
+        <span class="footer-chip chip-soon" data-i18n="fbSoon">Facebook Page (Launching)</span>
+        <span class="footer-chip chip-soon" data-i18n="ytSoon">YouTube (Phase 2)</span>
+      </div>
+    </div>
+  </footer>
+
+  <dialog id="detailDialog" class="detail-dialog" aria-labelledby="dialogTitle">
+    <div class="dialog-shell">
+      <div class="dialog-head">
+        <div>
+          <span id="dialogStatusBadge" class="badge"></span>
+          <h2 id="dialogTitle"></h2>
+          <p id="dialogSubtitle" class="dialog-sub"></p>
+        </div>
+        <button type="button" id="closeDialogBtn" class="icon-btn" aria-label="Close details">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+      </div>
+      <div id="dialogBody" class="dialog-body"></div>
+      <div id="dialogActions" class="dialog-actions"></div>
+    </div>
+  </dialog>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>

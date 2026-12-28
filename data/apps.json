@@ -1,0 +1,750 @@
+{
+  "version": "1.0.0",
+  "updated": "2026-12-28",
+  "items": [
+    {
+      "id": "muelle",
+      "status": "verified",
+      "category": "desktop",
+      "name": "Muelle",
+      "version": "Native Rust",
+      "license": "Open Source",
+      "ramLabel": "~3–5 MB idle RAM",
+      "ramSortMb": 4,
+      "officialUrl": "https://github.com/crafter-station/Muelle",
+      "verificationBadge": {
+        "en": "Defender Clean • Low RAM",
+        "bn": "ডিফেন্ডার ক্লিন • লো র‍্যাম"
+      },
+      "summary": {
+        "en": "Ultra-lightweight macOS-style bottom dock and top menu bar for Windows built in Rust.",
+        "bn": "রাস্ট (Rust) দিয়ে তৈরি Windows-এর জন্য অত্যন্ত হালকা macOS-স্টাইল ডক এবং টপ মেনু বার।"
+      },
+      "replaces": {
+        "en": "Heavy commercial docks & clutter-filled Windows taskbar layouts",
+        "bn": "ভারী পেইড ডক অ্যাপ ও এলোমেলো ডিফল্ট টাস্কবার"
+      },
+      "privacy": {
+        "en": "Offline desktop tool, minimal RAM footprint (~3–5 MB)",
+        "bn": "অফলাইন ডেস্কটপ টুল, খুবই কম RAM (~3–5 MB)"
+      },
+      "auditNote": {
+        "en": "Verified running smoothly on Windows 11 with critical system tray apps promoted cleanly beside the overflow trigger.",
+        "bn": "Windows 11-এ পরীক্ষিত; মাত্র ~3–5 MB RAM ব্যবহার করে এবং গুরুত্বপূর্ণ ট্রে আইকনগুলো গুছিয়ে দেখায়।"
+      }
+    },
+    {
+      "id": "rustyfiles",
+      "status": "verified",
+      "category": "files",
+      "name": "rustyfiles",
+      "version": "v1.3.4",
+      "license": "MIT",
+      "ramLabel": "0 MB idle (when closed)",
+      "ramSortMb": 0,
+      "officialUrl": "https://github.com/gelenmedya/rustyfiles",
+      "verificationBadge": {
+        "en": "SHA-256 Verified • Defender Clean",
+        "bn": "SHA-256 যাচাইকৃত • ডিফেন্ডার ক্লিন"
+      },
+      "summary": {
+        "en": "Fast native Rust File Explorer replacement with dual-pane view, tabs, archive browsing, and custom copy engine.",
+        "bn": "ডুয়াল-পেন ভিউ, ট্যাব এবং ফাস্ট কপি ইঞ্জিনসহ নেটিভ Rust ফাইল এক্সপ্লোরার বিকল্প।"
+      },
+      "replaces": {
+        "en": "Default Windows File Explorer for daily power browsing",
+        "bn": "সাধারণ Windows File Explorer"
+      },
+      "privacy": {
+        "en": "Zero background daemon when configured; ~147 MB unpacked portable",
+        "bn": "বন্ধ থাকলে 0 MB RAM; পোর্টেবল ও ব্যাকগ্রাউন্ড টাস্ক ছাড়াই চলে"
+      },
+      "auditNote": {
+        "en": "SHA-256 verified and Defender clean. Tuning settings.toml disables background services, auto-update, and duplicate indexers cleanly.",
+        "bn": "SHA-256 ও Defender পরীক্ষিত। settings.toml টিউন করে ব্যাকগ্রাউন্ড সার্ভিস ও অটো-আপডেট পুরোপুরি বন্ধ রাখা যায়।"
+      }
+    },
+    {
+      "id": "everything",
+      "status": "verified",
+      "category": "files",
+      "name": "Everything (voidtools)",
+      "version": "v1.4.1.1032",
+      "license": "Freeware (Win32 C)",
+      "ramLabel": "~1–5 MB RAM",
+      "ramSortMb": 3,
+      "officialUrl": "https://www.voidtools.com",
+      "verificationBadge": {
+        "en": "Zero Telemetry • SHA-256",
+        "bn": "জিরো টেলিমেট্রি • SHA-256"
+      },
+      "summary": {
+        "en": "Instant NTFS file search across hundreds of thousands of files in milliseconds with near-zero memory overhead.",
+        "bn": "লক্ষ লক্ষ ফাইলের মধ্য থেকে মিলিসেকেন্ডে যেকোনো ফাইল খুঁজে বের করার অত্যন্ত হালকা Win32 টুল।"
+      },
+      "replaces": {
+        "en": "Slow built-in Windows Search indexing",
+        "bn": "ধীরগতির ডিফল্ট Windows Search"
+      },
+      "privacy": {
+        "en": "Zero telemetry, portable x64 build available",
+        "bn": "জিরো টেলিমেট্রি, পোর্টেবল x64 ভার্সন ব্যবহারযোগ্য"
+      },
+      "auditNote": {
+        "en": "Verified SHA-256 and Defender clean. Can be bound to a fast custom hotkey (e.g., Ctrl+Alt+S) for instant retrieval.",
+        "bn": "SHA-256 ও Defender-এ সম্পূর্ণ নিরাপদ। শর্টকাট হটকি দিয়ে যেকোনো ফাইল মুহূর্তেই খোঁজা যায়।"
+      }
+    },
+    {
+      "id": "shelves",
+      "status": "verified",
+      "category": "desktop",
+      "name": "Shelves",
+      "version": "v1.2.3",
+      "license": "MIT",
+      "ramLabel": "~59.6 MB private RAM",
+      "ramSortMb": 59.6,
+      "officialUrl": "https://github.com/medovanx/shelves",
+      "verificationBadge": {
+        "en": "SHA-256 Verified • Defender Clean",
+        "bn": "SHA-256 যাচাইকৃত • ডিফেন্ডার ক্লিন"
+      },
+      "summary": {
+        "en": "Transparent glassmorphism right-edge sliding desktop tabs and live folder portals with zero desktop icon clutter.",
+        "bn": "ডানদিকের স্ক্রিন-এজ থেকে স্লাইড হয়ে খোলা স্বচ্ছ গ্লাস ফোল্ডার ড্রয়ার—ডেস্কটপ পরিষ্কার রাখে।"
+      },
+      "replaces": {
+        "en": "Paid Stardock Fences & messy desktop shortcut grids",
+        "bn": "পেইড Stardock Fences ও অগোছালো ডেস্কটপ আইকন"
+      },
+      "privacy": {
+        "en": "Zero telemetry; CheckUpdates can be switched off",
+        "bn": "জিরো টেলিমেট্রি; অটো-আপডেট চেক বন্ধ রাখা যায়"
+      },
+      "auditNote": {
+        "en": "55.6 MB single portable .exe, SHA-256 verified and Defender clean. Tested smoothly alongside bottom docks.",
+        "bn": "৫৫.৬ MB পোর্টেবল .exe, SHA-256 ও Defender যাচাইকৃত এবং নিচের ডকের সাথে নির্বিঘ্নে কাজ করে।"
+      }
+    },
+    {
+      "id": "winorbit",
+      "status": "verified",
+      "category": "desktop",
+      "name": "WinOrbit",
+      "version": "v2.0.0",
+      "license": "GPL-3.0",
+      "ramLabel": "~61.3 MB working set",
+      "ramSortMb": 61.3,
+      "officialUrl": "https://github.com/Mahadi-Siraj/WinOrbit",
+      "verificationBadge": {
+        "en": "Zero Idle Net • SHA-256",
+        "bn": "জিরো নেটওয়ার্ক • SHA-256"
+      },
+      "summary": {
+        "en": "Privacy-first Windows Dynamic Island, quick launcher (Alt+Space), focus countdown/stopwatch, notes, and calendar.",
+        "bn": "প্রাইভেসি-ফার্স্ট ডায়নামিক আইল্যান্ড, ফোকাস টাইমার, নোটস, ক্যালেন্ডার এবং কুইক লঞ্চার (Alt+Space)।"
+      },
+      "replaces": {
+        "en": "Closed-source dynamic notch apps & cloud-locked sticky notes",
+        "bn": "ক্লোজড-সোর্স নচ অ্যাপ ও ক্লাউড-নির্ভর টু-ডু/নোট অ্যাপ"
+      },
+      "privacy": {
+        "en": "Zero network activity at idle; portable Data folder",
+        "bn": "আইডল অবস্থায় কোনো নেটওয়ার্ক কল করে না; পোর্টেবল ডেটা ফোল্ডার"
+      },
+      "auditNote": {
+        "en": "SHA-256 verified and Defender clean. Settled working set ~61.3 MB with all local notes & reminders stored offline.",
+        "bn": "SHA-256 ও Defender-এ নিরাপদ। ~61.3 MB RAM-এ সব নোট ও রিমাইন্ডার অফলাইনে সংরক্ষণ করে।"
+      }
+    },
+    {
+      "id": "prism",
+      "status": "verified",
+      "category": "files",
+      "name": "Prism Download Manager",
+      "version": "v1.2.14",
+      "license": "MIT",
+      "ramLabel": "~50 MB RAM",
+      "ramSortMb": 50,
+      "officialUrl": "https://github.com/FortoGraphy/prism-download-manager",
+      "verificationBadge": {
+        "en": "Portable Tauri 2 • Defender Clean",
+        "bn": "পোর্টেবল Tauri 2 • ডিফেন্ডার ক্লিন"
+      },
+      "summary": {
+        "en": "Clean Rust + Tauri 2 multi-stream download manager without Electron bloat or trial nag popups.",
+        "bn": "কোনো পপআপ বা Electron ব্লোট ছাড়াই Rust + Tauri 2 দিয়ে তৈরি ফাস্ট ডাউনলোড ম্যানেজার।"
+      },
+      "replaces": {
+        "en": "Paid IDM (cracked binaries) & heavy Electron downloaders",
+        "bn": "পেইড বা ক্র্যাকড IDM এবং ভারী Electron ডাউনলোডার"
+      },
+      "privacy": {
+        "en": "No Electron, portable, open-source MIT",
+        "bn": "Electron-মুক্ত, পোর্টেবল ও ওপেন-সোর্স MIT"
+      },
+      "auditNote": {
+        "en": "Verified Defender clean and uses ~50 MB RAM with native Windows WebView2 instead of bundling Chromium.",
+        "bn": "Defender-এ নিরাপদ প্রমাণিত এবং সম্পূর্ণ ব্রাউজার বান্ডেল না করে ~50 MB RAM-এ চলে।"
+      }
+    },
+    {
+      "id": "localsend",
+      "status": "verified",
+      "category": "phone-media",
+      "name": "LocalSend",
+      "version": "v1.19.0",
+      "license": "MIT / Open Source",
+      "ramLabel": "~30 MB RAM",
+      "ramSortMb": 30,
+      "officialUrl": "https://localsend.org",
+      "verificationBadge": {
+        "en": "Encrypted LAN • Zero Cloud",
+        "bn": "এনক্রিপ্টেড LAN • জিরো ক্লাউড"
+      },
+      "summary": {
+        "en": "Ultra-fast local Wi-Fi AirDrop alternative across Windows, Android, Linux, and iOS—no account or internet needed.",
+        "bn": "ইন্টারনেট বা অ্যাকাউন্ট ছাড়াই স্থানীয় Wi-Fi দিয়ে পিসি ও ফোনে দ্রুত ফাইল/ছবি পাঠানোর এয়ারড্রপ বিকল্প।"
+      },
+      "replaces": {
+        "en": "WhatsApp/Telegram self-chatting, SHAREit ads & USB cables",
+        "bn": "বিজ্ঞাপনভর্তি SHAREit বা ফাইল পাঠাতে মেসেঞ্জার/টেলিগ্রাম ব্যবহার"
+      },
+      "privacy": {
+        "en": "End-to-end encrypted on local Wi-Fi; zero cloud servers",
+        "bn": "লোকাল Wi-Fi-তে এন্ড-টু-এন্ড এনক্রিপ্টেড; কোনো ক্লাউড সার্ভার নেই"
+      },
+      "auditNote": {
+        "en": "Native C++/Flutter footprint (~30 MB RAM). Supports Quick Save directly into a custom folder on Drive E.",
+        "bn": "~30 MB RAM-এ চলে এবং সরাসরি পছন্দের ফোল্ডারে Quick Save সেট করা যায়।"
+      }
+    },
+    {
+      "id": "argus",
+      "status": "verified",
+      "category": "system",
+      "name": "Argus",
+      "version": "v0.9.2",
+      "license": "AGPL-3.0",
+      "ramLabel": "0 MB idle (on-demand)",
+      "ramSortMb": 0,
+      "officialUrl": "https://github.com/ray-lea/Argus",
+      "verificationBadge": {
+        "en": "SHA-256 Verified • On-Demand",
+        "bn": "SHA-256 যাচাইকৃত • অন-ডিমান্ড"
+      },
+      "summary": {
+        "en": "Native Rust Windows Task Manager with GPU/CPU/disk/network graphs, 30-day history, and locked-file/port finder.",
+        "bn": "Rust-এ তৈরি আধুনিক Windows টাস্ক ম্যানেজার—রিয়েল-টাইম গ্রাফ, পোর্ট এবং লকড-ফাইল ফাইন্ডারসহ।"
+      },
+      "replaces": {
+        "en": "Basic Windows Task Manager & separate port/lock utilities",
+        "bn": "সাধারণ Windows Task Manager"
+      },
+      "privacy": {
+        "en": "Zero telemetry; 0 MB RAM & 0 background tasks when closed",
+        "bn": "জিরো টেলিমেট্রি; বন্ধ থাকলে 0 MB RAM ও কোনো ব্যাকগ্রাউন্ড সার্ভিস নেই"
+      },
+      "auditNote": {
+        "en": "60.8 MB single portable .exe, SHA-256 verified and Defender clean. Runs cleanly on demand without startup overhead.",
+        "bn": "৬০.৮ MB সিঙ্গেল .exe, SHA-256 ও Defender যাচাইকৃত এবং স্টার্টআপ লোড ছাড়াই চলে।"
+      }
+    },
+    {
+      "id": "scrcpy",
+      "status": "verified",
+      "category": "phone-media",
+      "name": "Scrcpy",
+      "version": "Native C / SDL3",
+      "license": "Apache-2.0",
+      "ramLabel": "~20–30 MB RAM",
+      "ramSortMb": 25,
+      "officialUrl": "https://github.com/Genymobile/scrcpy",
+      "verificationBadge": {
+        "en": "60 FPS • Zero Cloud",
+        "bn": "60 FPS • জিরো ক্লাউড"
+      },
+      "summary": {
+        "en": "Zero-cloud 60 FPS Android screen mirroring and keyboard/mouse control over USB or local Wi-Fi.",
+        "bn": "কোনো ক্লাউড বা অ্যাকাউন্ট ছাড়াই USB বা Wi-Fi দিয়ে কম্পিউটার থেকে অ্যান্ড্রয়েড ফোন নিয়ন্ত্রণের সেরা টুল।"
+      },
+      "replaces": {
+        "en": "Ad-supported screen mirroring tools & laggy phone-link bloat",
+        "bn": "বিজ্ঞাপনযুক্ত ও ধীরগতির স্ক্রিন মিররিং সফটওয়্যার"
+      },
+      "privacy": {
+        "en": "100% local ADB stream; supports screen-off mode on phone",
+        "bn": "১০০% লোকাল ADB স্ট্রিম; ফোনের স্ক্রিন বন্ধ রেখেও পিসি থেকে চালানো যায়"
+      },
+      "auditNote": {
+        "en": "Native C/SDL3 binary using ~20–30 MB RAM with zero background phone app left installed.",
+        "bn": "~20–30 MB RAM ব্যবহার করে এবং ফোনে কোনো স্থায়ী থার্ড-পার্টি অ্যাপ রাখার দরকার হয় না।"
+      }
+    },
+    {
+      "id": "ytm-rs",
+      "status": "verified",
+      "category": "phone-media",
+      "name": "ytm-rs",
+      "version": "v0.4.0",
+      "license": "Open Source (Rust)",
+      "ramLabel": "~155 MB RAM",
+      "ramSortMb": 155,
+      "officialUrl": "https://github.com/grapedjuice/ytm-rs",
+      "verificationBadge": {
+        "en": "Native Rust • No Electron",
+        "bn": "নেটিভ Rust • Electron মুক্ত"
+      },
+      "summary": {
+        "en": "Fast native Rust YouTube Music desktop player with synced lyrics, mini-player, themes, and 10-band EQ.",
+        "bn": "সিঙ্কড লিরিক্স, মিনি-প্লেয়ার ও ১০-ব্যান্ড EQ-সহ নেটিভ Rust ইউটিউব মিউজিক ডেস্কটপ অ্যাপ।"
+      },
+      "replaces": {
+        "en": "1–2 GB browser tabs & heavy Electron YouTube Music wrappers",
+        "bn": "১–২ GB RAM খাওয়া ব্রাউজার ট্যাব ও ভারী Electron প্লেয়ার"
+      },
+      "privacy": {
+        "en": "Zero Electron, zero extra telemetry, portable mode supported",
+        "bn": "Electron ও অতিরিক্ত টেলিমেট্রি মুক্ত, পোর্টেবল মোড সাপোর্টেড"
+      },
+      "auditNote": {
+        "en": "Uses ~155 MB RAM (egui + rodio) instead of keeping a massive Chromium tab open just for music.",
+        "bn": "একটি ব্রাউজার ট্যাবের তুলনায় কয়েকগুণ কম (~155 MB) RAM-এ মিউজিক চালায়।"
+      }
+    },
+    {
+      "id": "eartrumpet",
+      "status": "verified",
+      "category": "phone-media",
+      "name": "EarTrumpet",
+      "version": "v2.3.0.0",
+      "license": "MIT",
+      "ramLabel": "Native lightweight tray",
+      "ramSortMb": 300,
+      "officialUrl": "https://github.com/File-New-Project/EarTrumpet",
+      "verificationBadge": {
+        "en": "SHA-256 Verified • Defender Clean",
+        "bn": "SHA-256 যাচাইকৃত • ডিফেন্ডার ক্লিন"
+      },
+      "summary": {
+        "en": "Clean per-app Windows volume control mixer directly from the system tray.",
+        "bn": "সিস্টেম ট্রে থেকেই প্রতিটি অ্যাপের ভলিউম আলাদাভাবে নিয়ন্ত্রণ করার সহজ ও হালকা মিক্সার।"
+      },
+      "replaces": {
+        "en": "Digging through Windows Settings for per-app audio levels",
+        "bn": "প্রতিবার Settings খুলে অ্যাপের সাউন্ড কমানো-বাড়ানো"
+      },
+      "privacy": {
+        "en": "Open-source MIT; native Windows tray utility",
+        "bn": "ওপেন-সোর্স MIT; হালকা নেটিভ উইন্ডোজ ইউটিলিটি"
+      },
+      "auditNote": {
+        "en": "SHA-256 verified WinGet MSIX release. Integrates seamlessly next to custom docks and trays.",
+        "bn": "SHA-256 যাচাইকৃত ও স্টার্টআপ-সহ কাস্টম ট্রে-র পাশে নির্বিঘ্নে কাজ করে।"
+      }
+    },
+    {
+      "id": "autodarkmode",
+      "status": "verified",
+      "category": "system",
+      "name": "Auto Dark Mode",
+      "version": "v11.1.1.1",
+      "license": "GPL-3.0",
+      "ramLabel": "~99.6 MB active svc",
+      "ramSortMb": 99.6,
+      "officialUrl": "https://github.com/AutoDarkMode/Windows-Auto-Night-Mode",
+      "verificationBadge": {
+        "en": "SHA-256 Verified • Offline",
+        "bn": "SHA-256 যাচাইকৃত • অফলাইন"
+      },
+      "summary": {
+        "en": "Automatic Windows Light/Dark theme, wallpaper slideshow, and mouse cursor scheduler with gaming GPU pause.",
+        "bn": "সূর্যোদয়-সূর্যাস্ত অনুযায়ী অটোমেটিক Windows থিম, ওয়ালপেপার এবং কার্সর পরিবর্তনের টুল।"
+      },
+      "replaces": {
+        "en": "Manual theme switching & limited built-in schedule apps",
+        "bn": "ম্যানুয়ালি বারবার ডার্ক/লাইট থিম বদলানো"
+      },
+      "privacy": {
+        "en": "Works offline with fixed coordinates (no geolocation required)",
+        "bn": "ম্যানুয়াল স্থানাঙ্ক দিয়ে অফলাইনে চলে; GPS লোকেশন দরকার হয় না"
+      },
+      "auditNote": {
+        "en": "SHA-256 verified and Defender clean. Gaming GPU monitor automatically pauses switches during games.",
+        "bn": "SHA-256 ও Defender যাচাইকৃত এবং গেমিংয়ের সময় থিম সুইচিং স্বয়ংক্রিয়ভাবে পজ রাখে।"
+      }
+    },
+    {
+      "id": "bibata",
+      "status": "verified",
+      "category": "desktop",
+      "name": "Bibata Cursors",
+      "version": "v2.0.7",
+      "license": "GPL-3.0",
+      "ramLabel": "0 MB background RAM",
+      "ramSortMb": 0,
+      "officialUrl": "https://github.com/ful1e5/Bibata_Cursor",
+      "verificationBadge": {
+        "en": "0 MB Idle • Static Files",
+        "bn": "0 MB RAM • স্ট্যাটিক ফাইল"
+      },
+      "summary": {
+        "en": "Sharp Material-design Windows cursor packs (Classic, Modern Ice, Amber) consuming zero background RAM.",
+        "bn": "সিস্টেমে কোনো ব্যাকগ্রাউন্ড RAM না খেয়েই Windows কার্সরকে আধুনিক ও সুন্দর করার কার্সর প্যাক।"
+      },
+      "replaces": {
+        "en": "Paid Steam cursor apps running extra background tray software",
+        "bn": "ব্যাকগ্রাউন্ডে চলা পেইড বা ভারী কার্সর অ্যাপ"
+      },
+      "privacy": {
+        "en": "Pure .cur/.ani static cursor files—zero executables running",
+        "bn": "কেবল স্ট্যাটিক .cur/.ani ফাইল—কোনো ব্যাকগ্রাউন্ড প্রসেস নেই"
+      },
+      "auditNote": {
+        "en": "Defender scanned clean. Pairs naturally with Auto Dark Mode for day/night cursor switching at 0 MB cost.",
+        "bn": "Defender-এ নিরাপদ প্রমাণিত এবং Auto Dark Mode-এর সাথে দিন-রাত অনুযায়ী বদলানো যায়।"
+      }
+    },
+    {
+      "id": "kurocat",
+      "status": "verified",
+      "category": "desktop",
+      "name": "KuroCat",
+      "version": "v1.4.4 (C++17)",
+      "license": "Open Source",
+      "ramLabel": "~22.9 MB RAM",
+      "ramSortMb": 22.9,
+      "officialUrl": "https://github.com/chanke17/kurocat",
+      "verificationBadge": {
+        "en": "400 KB Binary • Offline",
+        "bn": "৪০০ KB বাইনারি • অফলাইন"
+      },
+      "summary": {
+        "en": "Ultra-light native C++17 typing & mouse-tracking desktop cat companion (~400 KB binary).",
+        "bn": "টাইপিং ও মাউস অনুসরণ করা মাত্র ~400 KB সাইজের অত্যন্ত হালকা নেটিভ C++17 ডেস্কটপ পেট।"
+      },
+      "replaces": {
+        "en": "Bongo Cat (~117 MB RAM) & multi-hundred MB pet simulators",
+        "bn": "Bongo Cat (~117 MB RAM) ও ভারী ডেস্কটপ পেট সিমুলেটর"
+      },
+      "privacy": {
+        "en": "100% offline local executable",
+        "bn": "১০০% অফলাইন লোকাল অ্যাপ"
+      },
+      "auditNote": {
+        "en": "Uses ~5x less RAM (~22.9 MB) than legacy Bongo Cat builds while keeping smooth multi-skin animations.",
+        "bn": "পুরোনো Bongo Cat-এর তুলনায় প্রায় ৫ গুণ কম (~22.9 MB) RAM খরচ করে।"
+      }
+    },
+    {
+      "id": "oneko",
+      "status": "verified",
+      "category": "desktop",
+      "name": "Oneko",
+      "version": "Native",
+      "license": "Open Source",
+      "ramLabel": "~9.8 MB RAM",
+      "ramSortMb": 9.8,
+      "officialUrl": "https://github.com/eepyfemboi/oneko-desktop",
+      "verificationBadge": {
+        "en": "0% CPU • Offline",
+        "bn": "0% CPU • অফলাইন"
+      },
+      "summary": {
+        "en": "Minimal retro pixel cat that sleeps on window title bars and chases your cursor at ~9.8 MB RAM.",
+        "bn": "মাত্র ~9.8 MB RAM-এ উইন্ডো টাইটেল বারে ঘুমানো ও মাউসের পেছনে ছোটা রেট্রো পিক্সেল বিড়াল।"
+      },
+      "replaces": {
+        "en": "Heavy animated desktop pets draining battery",
+        "bn": "ব্যাটারি ও RAM শেষ করা ভারী ডেস্কটপ পেট"
+      },
+      "privacy": {
+        "en": "100% offline; 0% idle CPU usage",
+        "bn": "১০০% অফলাইন ও 0% আইডল CPU"
+      },
+      "auditNote": {
+        "en": "Tested on Windows 11 laptop at ~9.8 MB RAM with zero measurable background lag.",
+        "bn": "Windows 11 ল্যাপটপে ~9.8 MB RAM ও শূন্য ল্যাগে কাজ করতে দেখা গেছে।"
+      }
+    },
+    {
+      "id": "phonebox",
+      "status": "verified",
+      "category": "phone-media",
+      "name": "Phonebox",
+      "version": "Native Agent",
+      "license": "Open Source",
+      "ramLabel": "Minimal background agent",
+      "ramSortMb": 310,
+      "officialUrl": "https://github.com/ersinkoc/phonebox",
+      "verificationBadge": {
+        "en": "Zero Telemetry • Wi-Fi/USB",
+        "bn": "জিরো টেলিমেট্রি • Wi-Fi/USB"
+      },
+      "summary": {
+        "en": "Turns an old Android phone into a customizable desk touch control panel (Stream Deck) over Wi-Fi or USB.",
+        "bn": "পুরোনো বা সাধারণ অ্যান্ড্রয়েড ফোনকে Wi-Fi বা USB-তে কাস্টম পিসি কন্ট্রোল প্যানেলে (Stream Deck) রূপান্তর করে।"
+      },
+      "replaces": {
+        "en": "Dedicated hardware macro pads & ESP32 touchscreen boards",
+        "bn": "আলাদা দামী হার্ডওয়্যার Stream Deck বা ESP32 ডিসপ্লে বোর্ড"
+      },
+      "privacy": {
+        "en": "Local network communication; zero cloud lock-in",
+        "bn": "লোকাল নেটওয়ার্কে চলে; ক্লাউড লক-ইন নেই"
+      },
+      "auditNote": {
+        "en": "Minimal native background footprint; saves hardware cost by reusing your existing Android phone.",
+        "bn": "খুবই হালকা ব্যাকগ্রাউন্ড এজেন্ট; বাড়তি হার্ডওয়্যার না কিনেই পুরোনো ফোন কাজে লাগানো যায়।"
+      }
+    },
+    {
+      "id": "filen",
+      "status": "verified",
+      "category": "office",
+      "name": "Filen",
+      "version": "v3.0.55",
+      "license": "AGPL-3.0",
+      "ramLabel": "~240 MB unpacked Electron",
+      "ramSortMb": 240,
+      "officialUrl": "https://github.com/FilenCloudDienste/filen-desktop",
+      "verificationBadge": {
+        "en": "AES-256 E2EE • SHA-256",
+        "bn": "AES-256 E2EE • SHA-256"
+      },
+      "summary": {
+        "en": "Zero-knowledge AES-256 encrypted cloud drive (10 GB free tier) with portable desktop sync.",
+        "bn": "১০ GB ফ্রি স্টোরেজসহ জিরো-নলেজ AES-256 এনক্রিপ্টেড ওপেন-সোর্স ক্লাউড ড্রাইভ।"
+      },
+      "replaces": {
+        "en": "Unencrypted consumer cloud drives without zero-knowledge privacy",
+        "bn": "জিরো-নলেজ এনক্রিপশনহীন সাধারণ ক্লাউড ড্রাইভ"
+      },
+      "privacy": {
+        "en": "Zero-knowledge AES-256 end-to-end encryption (German GDPR)",
+        "bn": "জিরো-নলেজ AES-256 এন্ড-টু-এন্ড এনক্রিপশন"
+      },
+      "auditNote": {
+        "en": "SHA-256 verified and Defender clean. Note: heavier Electron package (~240 MB unpacked), so keep on demand if RAM is tight.",
+        "bn": "SHA-256 ও Defender যাচাইকৃত; তবে Electron ভিত্তিক (~240 MB), তাই প্রয়োজনে অন-ডিমান্ড ব্যবহার ভালো।"
+      }
+    },
+    {
+      "id": "libreoffice",
+      "status": "verified",
+      "category": "office",
+      "name": "LibreOffice",
+      "version": "Offline Suite",
+      "license": "MPL-2.0 (Open Source)",
+      "ramLabel": "Native offline suite",
+      "ramSortMb": 320,
+      "officialUrl": "https://www.libreoffice.org",
+      "verificationBadge": {
+        "en": "100% Offline • Zero Ads",
+        "bn": "১০০% অফলাইন • জিরো বিজ্ঞাপন"
+      },
+      "summary": {
+        "en": "Complete offline open-source office suite (Writer, Calc, Impress) without subscriptions or telemetry.",
+        "bn": "সাবস্ক্রিপশন বা ক্র্যাক ছাড়াই Word, Excel ও PowerPoint-এর সম্পূর্ণ অফলাইন ওপেন-সোর্স বিকল্প।"
+      },
+      "replaces": {
+        "en": "Paid/cracked Microsoft Office suites & cloud-forced web editors",
+        "bn": "পেইড বা ঝুঁকিপূর্ণ ক্র্যাকড Microsoft Office"
+      },
+      "privacy": {
+        "en": "100% offline processing, zero forced Microsoft cloud sync",
+        "bn": "১০০% অফলাইনে চলে, কোনো বাধ্যতামূলক ক্লাউড সিঙ্ক নেই"
+      },
+      "auditNote": {
+        "en": "Safe official alternative to risky third-party Office activators/cracks common in student setups.",
+        "bn": "ছাত্র-ছাত্রীদের পিসিতে অনিরাপদ অফিস ক্র্যাক বা অ্যাক্টিভেটরের নিরাপদ বিকল্প।"
+      }
+    },
+    {
+      "id": "craftly-robot",
+      "status": "avoid",
+      "category": "avoid",
+      "name": "Craftly Robot",
+      "version": "Flagged",
+      "license": "Proprietary Mesh",
+      "ramLabel": "High CPU/GPU/RAM drain",
+      "ramSortMb": 999,
+      "officialUrl": "https://cloud.craftlyrobot.com",
+      "verificationBadge": {
+        "en": "Avoid • Resource Drain",
+        "bn": "সতর্কতা • রিসোর্স ড্রেইন"
+      },
+      "summary": {
+        "en": "Distributed AI compute mesh that runs background worker loads on your PC, spiking CPU/GPU and draining RAM.",
+        "bn": "ব্যাকগ্রাউন্ডে আপনার পিসির CPU/GPU এবং RAM ব্যবহার করা ডিস্ট্রিবিউটেড AI কম্পিউট টুল।"
+      },
+      "replaces": {
+        "en": "Keep background compute meshes off daily laptops; run local tools strictly on demand",
+        "bn": "দৈনন্দিন ল্যাপটপে এ ধরনের ব্যাকগ্রাউন্ড কম্পিউট মেশ ব্যবহার না করাই নিরাপদ"
+      },
+      "privacy": {
+        "en": "Background external compute workloads",
+        "bn": "ব্যাকগ্রাউন্ডে এক্সটার্নাল ওয়ার্কলোড রান করে"
+      },
+      "auditNote": {
+        "en": "Rejected immediately during watchlist audit due to high background resource drain and laptop thermal risk.",
+        "bn": "উচ্চ CPU/GPU লোড ও ল্যাপটপ অতিরিক্ত গরম হওয়ার ঝুঁকির কারণে তালিকা থেকে বাদ দেওয়া হয়েছে।"
+      }
+    },
+    {
+      "id": "spectrumcpp",
+      "status": "avoid",
+      "category": "avoid",
+      "name": "SpectrumCpp",
+      "version": "Discarded",
+      "license": "Unverified Binary",
+      "ramLabel": "Defender Alert",
+      "ramSortMb": 999,
+      "officialUrl": "https://github.com/diqezit/SpectrumCpp",
+      "verificationBadge": {
+        "en": "Defender Flagged • Deleted",
+        "bn": "ডিফেন্ডার অ্যালার্ট • ডিলিটেড"
+      },
+      "summary": {
+        "en": "Flagged by Windows Defender (MpCmdRun.exe) as a potentially unwanted / virus risk during pre-install scan.",
+        "bn": "ইনস্টলের আগে Windows Defender স্ক্যানে সম্ভাব্য ভাইরাস/অনাকাঙ্ক্ষিত ফাইল হিসেবে ধরা পড়েছে।"
+      },
+      "replaces": {
+        "en": "Always scan downloaded binaries before running; delete immediately on Defender flags",
+        "bn": "যে কোনো বাইনারি চালানোর আগে Defender দিয়ে স্ক্যান করুন ও ফ্ল্যাগ পেলে সাথে সাথে মুছে ফেলুন"
+      },
+      "privacy": {
+        "en": "Failed local malware screening",
+        "bn": "লোকাল ম্যালওয়্যার স্ক্রিনিংয়ে ব্যর্থ"
+      },
+      "auditNote": {
+        "en": "Immediately discarded and deleted without execution after Windows Defender security verification failed.",
+        "bn": "Windows Defender-এ ধরা পড়ার পর রান না করেই সাথে সাথে ডিলিট করা হয়েছে।"
+      }
+    },
+    {
+      "id": "bongo-cat-legacy",
+      "status": "avoid",
+      "category": "avoid",
+      "name": "Bongo Cat (Legacy)",
+      "version": "Replaced",
+      "license": "Open Source",
+      "ramLabel": "~117 MB RAM",
+      "ramSortMb": 117,
+      "officialUrl": "https://github.com/vladelaina/BongoCat",
+      "verificationBadge": {
+        "en": "Heavy vs KuroCat",
+        "bn": "অতিরিক্ত RAM ব্যবহার"
+      },
+      "summary": {
+        "en": "Popular typing cat pet, but uses ~117 MB RAM compared to KuroCat's ~22.9 MB native C++17 build.",
+        "bn": "জনপ্রিয় ডেস্কটপ পেট হলেও প্রায় ~117 MB RAM খায়—যার বিপরীতে KuroCat মাত্র ~22.9 MB নেয়।"
+      },
+      "replaces": {
+        "en": "KuroCat (~22.9 MB RAM) or Oneko (~9.8 MB RAM)",
+        "bn": "KuroCat (~22.9 MB RAM) অথবা Oneko (~9.8 MB RAM)"
+      },
+      "privacy": {
+        "en": "Safe, just ~5x heavier on RAM than native C++ alternative",
+        "bn": "নিরাপদ, তবে নেটিভ C++ বিকল্পের চেয়ে প্রায় ৫ গুণ বেশি RAM নেয়"
+      },
+      "auditNote": {
+        "en": "Cleanly uninstalled in favor of KuroCat (~400 KB binary, ~22.9 MB RAM).",
+        "bn": "হালকা সিস্টেমের জন্য আনইনস্টল করে KuroCat ব্যবহার করা হয়েছে।"
+      }
+    },
+    {
+      "id": "madify",
+      "status": "avoid",
+      "category": "avoid",
+      "name": "Madify",
+      "version": "v1.2.3",
+      "license": "NONE (No OSI License)",
+      "ramLabel": "Unlicensed Wrapper",
+      "ramSortMb": 500,
+      "officialUrl": "https://github.com/madriztra/Madify",
+      "verificationBadge": {
+        "en": "No Open License",
+        "bn": "লাইসেন্স নেই"
+      },
+      "summary": {
+        "en": "Experimental Rust/WebView2 browser wrapper explicitly marked NONE for license—unsuitable as a daily browser.",
+        "bn": "ওপেন-সোর্স লাইসেন্সবিহীন (NONE) পরীক্ষামূলক ব্রাউজার র‍্যাপার—দৈনন্দিন ব্যবহারের উপযোগী নয়।"
+      },
+      "replaces": {
+        "en": "Firefox, Brave, or Chrome for security-critical daily browsing",
+        "bn": "নিরাপদ ব্রাউজিংয়ের জন্য Firefox, Brave বা Chrome"
+      },
+      "privacy": {
+        "en": "Missing OSI license terms & mature security review",
+        "bn": "ওপেন-সোর্স লাইসেন্স ও পূর্ণ নিরাপত্তা অডিট অনুপস্থিত"
+      },
+      "auditNote": {
+        "en": "Skipped under strict open-source & browser security verification standards.",
+        "bn": "কঠোর ওপেন-সোর্স এবং ব্রাউজার সিকিউরিটি নীতিমালার কারণে বাদ দেওয়া হয়েছে।"
+      }
+    },
+    {
+      "id": "pill-poni",
+      "status": "avoid",
+      "category": "avoid",
+      "name": "Pill & Poni",
+      "version": "v3.0 / v1.9",
+      "license": "All Rights Reserved / None",
+      "ramLabel": "Telemetry / Closed",
+      "ramSortMb": 500,
+      "officialUrl": "https://github.com/ASRumon/Pill",
+      "verificationBadge": {
+        "en": "Closed / No License",
+        "bn": "ক্লোজড / লাইসেন্সহীন"
+      },
+      "summary": {
+        "en": "Feature-rich Windows notch tools, but Pill is closed-source and Poni lacks a LICENSE file while pinging external APIs.",
+        "bn": "দেখতে আকর্ষণীয় হলেও Pill ক্লোজড-সোর্স এবং Poni-তে লাইসেন্স ফাইল নেই ও এক্সটার্নাল API পিং করে।"
+      },
+      "replaces": {
+        "en": "WinOrbit (GPL-3.0, zero network activity at idle)",
+        "bn": "WinOrbit (GPL-3.0, আইডল অবস্থায় জিরো নেটওয়ার্ক)"
+      },
+      "privacy": {
+        "en": "Not OSI open-source; external stats/weather API pings",
+        "bn": "ওপেন-সোর্স নয় ও ব্যাকগ্রাউন্ডে এক্সটার্নাল API কল করে"
+      },
+      "auditNote": {
+        "en": "Not preferred under LEAPS BD privacy-first standards when GPL-3.0 WinOrbit covers the same workflow offline.",
+        "bn": "অফলাইন GPL-3.0 বিকল্প WinOrbit থাকায় প্রাইভেসি স্ট্যান্ডার্ডের কারণে বাদ দেওয়া হয়েছে।"
+      }
+    },
+    {
+      "id": "deskcrate",
+      "status": "avoid",
+      "category": "avoid",
+      "name": "DeskCrate",
+      "version": "v0.2.0",
+      "license": "Open Source",
+      "ramLabel": "Superseded",
+      "ramSortMb": 400,
+      "officialUrl": "https://github.com/seiya058904/DeskCrate",
+      "verificationBadge": {
+        "en": "Replaced by Shelves",
+        "bn": "Shelves দ্বারা প্রতিস্থাপিত"
+      },
+      "summary": {
+        "en": "Desktop drawer tool that only expanded downward and required manual TOML file edits instead of a settings UI.",
+        "bn": "কেবল নিচের দিকে খোলে এবং সেটিংস UI-এর বদলে ম্যানুয়ালি TOML ফাইল এডিট করতে হয়।"
+      },
+      "replaces": {
+        "en": "Shelves (v1.2.3, MIT — sideways glass drawers + visual UI)",
+        "bn": "Shelves (v1.2.3, MIT — পাশ থেকে খোলা গ্লাস ড্রয়ার ও সহজ UI)"
+      },
+      "privacy": {
+        "en": "Local tool, replaced solely for usability",
+        "bn": "লোকাল টুল, তবে ব্যবহারযোগ্যতার কারণে বাদ দেওয়া"
+      },
+      "auditNote": {
+        "en": "Replaced cleanly by Shelves after testing 49 shortcuts across stacked transparent side drawers.",
+        "bn": "স্লাইডিং সাইড ড্রয়ার সুবিধার জন্য Shelves দিয়ে প্রতিস্থাপন করা হয়েছে।"
+      }
+    }
+  ]
+}

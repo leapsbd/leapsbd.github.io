@@ -1,0 +1,8 @@
+# Keep local tooling, drafts, and test scripts off the public GitHub Pages repo
+docs/
+tests/
+server.ps1
+start.bat
+Push-To-GitHub.bat
+.DS_Store
+Thumbs.db
