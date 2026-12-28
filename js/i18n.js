@@ -59,7 +59,7 @@ export const I18N = {
       "Independent, privacy-first software benchmarks curated from Bangladesh. All trademarks & binaries belong strictly to their original developers.",
     communityLabel: "Channels:",
     footerVerifyLink: "Safety Guide",
-    fbSoon: "Facebook Page (Launching)",
+    fbLive: "Facebook Page",
     ytSoon: "YouTube (Phase 2)"
   },
   bn: {
@@ -122,7 +122,7 @@ export const I18N = {
       "বাংলাদেশ থেকে পরীক্ষিত ও প্রাইভেসি-ফার্স্ট সফটওয়্যার বেঞ্চমার্ক হাব। সকল অ্যাপের স্বত্ব মূল ডেভেলপারদের।",
     communityLabel: "চ্যানেলসমূহ:",
     footerVerifyLink: "সেফটি গাইড",
-    fbSoon: "Facebook পেজ (শীঘ্রই)",
+    fbLive: "Facebook পেজ",
     ytSoon: "YouTube (Phase 2)"
   }
 };
